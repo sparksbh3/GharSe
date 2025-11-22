@@ -1,0 +1,156 @@
+import type { FoodListing } from './types';
+import imageData from './placeholder-images.json';
+
+const getImg = (id: string) => imageData.placeholderImages.find(img => img.id === id);
+
+export const mockFoodListings: FoodListing[] = [
+  {
+    id: '1',
+    title: 'Pav Bhaji',
+    description: 'A popular Indian street food consisting of a spicy vegetable mash served with soft, buttered bread rolls.',
+    price: 120,
+    servings: 5,
+    cook: {
+      id: 'cook-1',
+      name: 'Anjali Sharma',
+      avatarUrl: getImg('avatar-1')?.imageUrl || '',
+    },
+    imageUrl: getImg('food-7')?.imageUrl || '',
+    imageHint: getImg('food-7')?.imageHint || '',
+    location: {
+      address: '1st Lane, Shillong Patty, Silchar',
+      lat: 24.8249,
+      lng: 92.7932,
+    },
+    reviews: [
+      {
+        id: 'review-1',
+        rating: 5,
+        comment: 'Absolutely delicious! Tasted just like my mom\'s cooking.',
+        author: { name: 'Rohan Verma', avatarUrl: getImg('avatar-2')?.imageUrl || '' },
+        createdAt: '2024-05-20T10:00:00Z',
+      },
+      {
+        id: 'review-2',
+        rating: 4,
+        comment: 'Very tasty and wholesome meal. Will order again!',
+        author: { name: 'Priya Singh', avatarUrl: getImg('avatar-3')?.imageUrl || '' },
+        createdAt: '2024-05-21T12:30:00Z',
+      },
+    ],
+    createdAt: '2024-05-20T08:00:00Z',
+  },
+  {
+    id: '2',
+    title: 'Paneer Butter Masala',
+    description: 'Soft paneer cubes in a luscious, buttery tomato gravy. A North Indian classic you can\'t resist.',
+    price: 220,
+    servings: 3,
+    cook: {
+      id: 'cook-2',
+      name: 'Vikram Mehta',
+      avatarUrl: getImg('avatar-2')?.imageUrl || '',
+    },
+    imageUrl: getImg('food-2')?.imageUrl || '',
+    imageHint: getImg('food-2')?.imageHint || '',
+    location: {
+      address: 'Central Road, Opposite Gold-Digi, Silchar',
+      lat: 24.8250,
+      lng: 92.7940,
+    },
+    reviews: [
+       {
+        id: 'review-3',
+        rating: 5,
+        comment: 'The best paneer I have had in a long time. Highly recommended!',
+        author: { name: 'Sneha Patel', avatarUrl: getImg('avatar-1')?.imageUrl || '' },
+        createdAt: '2024-05-22T19:00:00Z',
+      },
+    ],
+    createdAt: '2024-05-22T14:00:00Z',
+  },
+  {
+    id: '3',
+    title: 'Hyderabadi Veg Biryani',
+    description: 'Aromatic basmati rice cooked with mixed vegetables and a blend of exotic spices. A royal treat.',
+    price: 250,
+    servings: 4,
+    cook: {
+      id: 'cook-1',
+      name: 'Anjali Sharma',
+      avatarUrl: getImg('avatar-1')?.imageUrl || '',
+    },
+    imageUrl: getImg('food-3')?.imageUrl || '',
+    imageHint: getImg('food-3')?.imageHint || '',
+    location: {
+      address: '1st Lane, Shillong Patty, Silchar',
+      lat: 24.8249,
+      lng: 92.7932,
+    },
+    reviews: [],
+    createdAt: '2024-05-23T09:30:00Z',
+  },
+  {
+    id: '4',
+    title: 'Veg Thali',
+    description: 'A complete vegetarian meal with a variety of dishes, including rice, dal, vegetables, and bread.',
+    price: 180,
+    servings: 8,
+    cook: {
+      id: 'cook-3',
+      name: 'Lakshmi Iyer',
+      avatarUrl: getImg('avatar-3')?.imageUrl || '',
+    },
+    imageUrl: getImg('food-4')?.imageUrl || '',
+    imageHint: getImg('food-4')?.imageHint || '',
+    location: {
+      address: 'Hospital Road, near Downtown Hospital, Silchar',
+      lat: 24.8210,
+      lng: 92.7980,
+    },
+    reviews: [],
+    createdAt: '2024-05-23T10:00:00Z',
+  },
+    {
+    id: '5',
+    title: 'Aloo Paratha',
+    description: 'Whole wheat flatbread stuffed with a spiced potato filling. Served with a side of yogurt and pickle.',
+    price: 120,
+    servings: 6,
+    cook: {
+      id: 'cook-2',
+      name: 'Vikram Mehta',
+      avatarUrl: getImg('avatar-2')?.imageUrl || '',
+    },
+    imageUrl: getImg('food-5')?.imageUrl || '',
+    imageHint: getImg('food-5')?.imageHint || '',
+    location: {
+      address: 'Central Road, Opposite Gold-Digi, Silchar',
+      lat: 24.8250,
+      lng: 92.7940,
+    },
+    reviews: [],
+    createdAt: '2024-05-23T11:00:00Z',
+  },
+  {
+    id: '6',
+    title: 'Hot Samosas (2 pieces)',
+    description: 'Crispy, flaky pastry filled with a savory mixture of spiced potatoes and peas. Perfect evening snack.',
+    price: 50,
+    servings: 10,
+    cook: {
+      id: 'cook-1',
+      name: 'Anjali Sharma',
+      avatarUrl: getImg('avatar-1')?.imageUrl || '',
+    },
+    imageUrl: getImg('food-6')?.imageUrl || '',
+    imageHint: getImg('food-6')?.imageHint || '',
+    location: {
+      address: '1st Lane, Shillong Patty, Silchar',
+      lat: 24.8249,
+      lng: 92.7932,
+    },
+    reviews: [],
+    createdAt: '2024-05-23T16:00:00Z',
+  },
+];

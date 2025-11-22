@@ -1,0 +1,70 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-image-1",
+      "description": "A vibrant spread of home-cooked Indian food.",
+      "imageUrl": "https://images.unsplash.com/photo-1581600140682-d4e68c8cde32?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxpbmRpYW4lMjBmb29kfGVufDB8fHx8MTc2MzcwNTUzMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "indian food"
+    },
+    {
+      "id": "food-1",
+      "description": "A plate of delicious pav bhaji.",
+      "imageUrl": "https://images.unsplash.com/photo-1753357303396-704b5abe8945?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwYXYlMjBiaGFqaXxlbnwwfHx8fDE3NjM4MTAxMzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pav bhaji"
+    },
+    {
+      "id": "food-2",
+      "description": "Plate of paneer butter masala with naan.",
+      "imageUrl": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwYW5lZXIlMjBtYXNhbGF8ZW58MHx8fHwxNzYzODEwMTkxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "paneer butter"
+    },
+    {
+      "id": "food-3",
+      "description": "Hyderabadi veg biryani in a traditional pot.",
+      "imageUrl": "https://images.unsplash.com/photo-1701579231305-d84d8af9a3fd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiaXJ5YW5pfGVufDB8fHx8MTc2MzgwOTg0OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "biryani"
+    },
+    {
+      "id": "food-4",
+      "description": "A vegetarian thali with various dishes.",
+      "imageUrl": "https://images.unsplash.com/photo-1742281258189-3b933879867a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx2ZWclMjB0aGFsaXxlbnwwfHx8fDE3NjM4MTAzMDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "veg thali"
+    },
+    {
+      "id": "food-5",
+      "description": "Aloo paratha with yogurt.",
+      "imageUrl": "https://images.unsplash.com/photo-1580064003296-29deb3521370?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhbG9vJTIwcGFyYXRoYXxlbnwwfHx8fDE3NjM3MzM2OTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "aloo paratha"
+    },
+    {
+      "id": "food-6",
+      "description": "Freshly made samosas on a plate.",
+      "imageUrl": "https://images.unsplash.com/photo-1601050690294-397f3c324515?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzYW1vc2FzfGVufDB8fHx8MTc2MzgwOTA4NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "samosas"
+    },
+    {
+      "id": "food-7",
+      "description": "A plate of delicious pav bhaji.",
+      "imageUrl": "https://images.unsplash.com/photo-1753357303396-704b5abe8945?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwYXYlMjBiaGFqaXxlbnwwfHx8fDE3NjM4MTAxMzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pav bhaji"
+    },
+    {
+      "id": "avatar-1",
+      "description": "Avatar of a smiling woman.",
+      "imageUrl": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d29tYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjM3NDUyNDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "avatar-2",
+      "description": "Avatar of a man.",
+      "imageUrl": "https://images.unsplash.com/photo-1583195763986-0231686dcd43?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjM3MDc5ODN8MA&ixlibrb-4.1.0&q=80&w=1080",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "avatar-3",
+      "description": "Avatar of another woman.",
+      "imageUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjM3MTEyNTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    }
+  ]
+}
